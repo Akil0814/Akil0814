@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-labelledby="title description">
+  <title id="title">动画评价四象限</title>
+  <desc id="description">横轴为叙事完成度，向右增加。纵轴为思想与表达价值，向上增加。左上为章鱼哔的原罪，右上为魔法少女小圆，左下为 BanG Dream! Ave Mujica，右下为想要成为影之实力者！。</desc>
+  <rect x="1" y="1" width="718" height="618" rx="16" fill="#fff" stroke="#ddd"/>
+
+  <g>
+    <path d="M92 32h300v250H92Z" fill="#f0f5fb"/>
+    <path d="M392 32h300v250H392Z" fill="#e5edf8"/>
+    <path d="M92 282h300v250H92Z" fill="#f6f6f7"/>
+    <path d="M392 282h300v250H392Z" fill="#efeff1"/>
+  </g>
+  <g fill="none" stroke="#a4a7ae" stroke-width="1.6">
+    <path d="M92 32v500h600"/>
+    <path d="M392 32v500M92 282h600"/>
+  </g>
+
+  <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" text-anchor="middle" fill="#191b21">
+    <g font-size="21" font-weight="600">
+      <text x="242" y="72" fill="#254767">有价值但不够成熟</text>
+      <text x="542" y="72" fill="#254767">优秀的艺术作品</text>
+      <text x="242" y="502" fill="#535963">价值与完成度均低</text>
+      <text x="542" y="502" fill="#535963">成功的纯娱乐作品</text>
+    </g>
+
+    <g font-size="20">
+      <text x="270" y="143">章鱼哔的原罪</text>
+      <text x="565" y="113">魔法少女小圆</text>
+      <text x="242" y="377" font-size="19">BanG Dream! Ave Mujica</text>
+      <text x="542" y="377">想要成为影之实力者！</text>
+    </g>
+
+    <g font-size="23">
+      <text x="392" y="584">叙事完成度 →</text>
+      <text transform="translate(43 282) rotate(-90)">思想与表达价值 →</text>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="270" cy="167" r="10" fill="#6b90bc"/>
+    <circle cx="565" cy="137" r="10" fill="#6b90bc"/>
+    <circle cx="242" cy="401" r="10" fill="#b9817b"/>
+    <circle cx="542" cy="401" r="10" fill="#858994"/>
+  </g>
+</svg>
