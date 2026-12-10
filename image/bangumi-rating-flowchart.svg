@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="670" viewBox="0 0 620 670" role="img" aria-labelledby="title description">
+  <title id="title">我的动画评分体系</title>
+  <desc id="description">先看作品想提供怎样的体验，从娱乐和表达两个角度判断它是否实现自身目标。形成基础评价后，再考虑共鸣、演出、音乐和角色带来的加分，以及叙事崩坏和表达失效带来的减分，得出最终主观评分。</desc>
+  <rect x="1" y="1" width="618" height="668" rx="16" fill="#fff" stroke="#ddd"/>
+
+  <g fill="none" stroke="#91959f" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M310 96v30m-151 24v-24h302v24"/>
+    <path d="M159 250v28h302v-28m-151 28v28"/>
+    <path d="M310 382v30m-151 25v-25h302v25"/>
+    <path d="M159 535v27h302v-27m-151 27v27"/>
+  </g>
+
+  <g stroke-width="1.6">
+    <rect x="132" y="26" width="356" height="70" rx="15" fill="#f6f6f7" stroke="#c6c7cb"/>
+    <g fill="#f0f5fb" stroke="#7794b5">
+      <rect x="28" y="150" width="262" height="100" rx="15"/>
+      <rect x="330" y="150" width="262" height="100" rx="15"/>
+    </g>
+    <rect x="132" y="306" width="356" height="76" rx="15" fill="#f6f6f7" stroke="#c6c7cb"/>
+    <rect x="28" y="437" width="262" height="98" rx="15" fill="#eff7f3" stroke="#689e89"/>
+    <rect x="330" y="437" width="262" height="98" rx="15" fill="#fcf1f0" stroke="#b9817b"/>
+    <rect x="188" y="589" width="244" height="54" rx="14" fill="#efeff1" stroke="#c6c7cb"/>
+  </g>
+
+  <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" text-anchor="middle" fill="#191b21">
+    <text x="310" y="69" font-size="25" font-weight="600">作品试图提供什么？</text>
+
+    <g font-size="23" font-weight="700">
+      <text x="159" y="187" fill="#254767">娱乐导向</text>
+      <text x="461" y="187" fill="#254767">表达导向</text>
+      <text x="159" y="474" fill="#245744">额外加分</text>
+      <text x="461" y="474" fill="#813c38">重大减分</text>
+      <text x="310" y="624">最终主观评分</text>
+    </g>
+    <g font-size="20">
+      <text x="159" y="222">有趣、爽感、角色魅力</text>
+      <text x="461" y="222">逻辑、主题、情感价值</text>
+      <text x="159" y="507">共鸣、演出、音乐、角色</text>
+      <text x="461" y="507">叙事崩坏、表达失效</text>
+    </g>
+
+    <text x="310" y="337" font-size="23" font-weight="600">作品是否实现自身目标？</text>
+    <text x="310" y="364" font-size="19" fill="#535963">形成基础评价</text>
+  </g>
+</svg>
